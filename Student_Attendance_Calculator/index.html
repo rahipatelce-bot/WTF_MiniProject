@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Attendance Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Student Attendance Calculator</h1>
+        <p class="subtitle">Track your attendance beautifully!</p>
+
+        <div class="card">
+
+            <h2>Student Details</h2>
+
+            <label>Student Name</label>
+            <input type="text" id="studentName"
+                   placeholder="Enter your name">
+
+            <label>Course / Branch</label>
+            <input type="text" id="course"
+                   placeholder="Enter your course">
+
+            <h2>Attendance Details</h2>
+
+            <label>Total Classes</label>
+            <input type="number" id="totalClasses"
+                   placeholder="Enter total classes">
+
+            <label>Attended Classes</label>
+            <input type="number" id="attendedClasses"
+                   placeholder="Enter attended classes">
+
+            <button onclick="calculateAttendance()">
+                Calculate Attendance
+            </button>
+
+            <button class="reset" onclick="resetForm()">
+                Reset
+            </button>
+
+            <div id="result"></div>
+
+        </div>
+
+        <p class="footer">Made with love for students ♡</p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
